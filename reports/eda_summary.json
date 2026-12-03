@@ -1,0 +1,52 @@
+{
+  "cleaning_report": {
+    "rows_raw": 48895,
+    "rows_after_dedup": 48895,
+    "missing_before": {
+      "name": 16,
+      "host_name": 21,
+      "last_review": 10052,
+      "reviews_per_month": 10052
+    },
+    "rows_price_below_min": 11,
+    "rows_price_above_max": 239,
+    "minimum_nights_capped": 14,
+    "rows_clean": 48645,
+    "rows_removed_pct": 0.51
+  },
+  "median_price_by_room_type": {
+    "Entire home/apt": 160.0,
+    "Private room": 70.0,
+    "Shared room": 45.0
+  },
+  "median_price_by_borough": {
+    "Bronx": 65.0,
+    "Brooklyn": 90.0,
+    "Manhattan": 149.0,
+    "Queens": 75.0,
+    "Staten Island": 75.0
+  },
+  "top_correlations_with_log_price": {
+    "dist_times_square_km": -0.398,
+    "longitude": -0.331,
+    "kw_private": -0.188,
+    "kw_cozy": -0.135,
+    "multi_listing_host": -0.116,
+    "kw_shared": -0.114,
+    "is_inactive": -0.081,
+    "has_reviews": -0.07,
+    "reviews_per_month": -0.053,
+    "number_of_reviews": -0.036,
+    "days_since_last_review": -0.027,
+    "kw_spacious": -0.008,
+    "minimum_nights": 0.025,
+    "kw_studio": 0.076,
+    "latitude": 0.082,
+    "name_word_count": 0.083,
+    "availability_365": 0.093,
+    "name_length": 0.097,
+    "kw_view": 0.108,
+    "calculated_host_listings_count": 0.142,
+    "kw_luxury": 0.176
+  }
+}

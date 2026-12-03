@@ -1,0 +1,6 @@
+model,cv_rmse_mean,cv_rmse_std,test_rmse,test_mae,test_median_ae,test_r2,train_rmse,fit_time_sec,run_id
+hist_gradient_boosting,85.168,2.374,84.359,43.477,21.881,0.49,77.696,8.79,daca1379ddae4c69a6f04db882e45843
+random_forest,85.73,2.323,84.57,43.391,21.631,0.487,61.253,6.129,999d3576d1d64b7689f372e89e9338c8
+gradient_boosting,86.372,2.148,86.023,44.313,22.532,0.47,82.711,49.181,590d3b6e14104efe8830bf9b08d097e4
+linear_regression,90.677,2.358,90.42,46.966,23.933,0.414,90.496,0.429,821ea52ee7404daaad52ec5323580ff6
+ridge,90.742,2.36,90.499,46.973,23.999,0.413,90.573,0.249,23289de3eae64b5fb68b1b3ccebdf21c
