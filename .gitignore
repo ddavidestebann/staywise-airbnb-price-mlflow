@@ -1,0 +1,35 @@
+# Datasets (raw data lives in S3)
+*.csv
+data/
+
+# Keep the small model-comparison table in the repo
+!reports/model_comparison.csv
+
+# MLflow tracking store and artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Secrets / credentials
+.env
+!.env.example
+*.pem
+.aws/
+
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Course material (not part of the project)
+*.docx
+Assigment 3 guide.txt
